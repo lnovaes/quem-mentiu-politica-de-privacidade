@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="Política de Privacidade do jogo Quem Mentiu? — o jogo não coleta dados pessoais, não exibe anúncios e não exige login. O progresso fica salvo apenas no seu aparelho." />
+    <link rel="icon" href="data:," />
+    <title>Política de Privacidade — Quem Mentiu?</title>
+    <style>
+      button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2rem; }
+      body { padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)); }
+    </style>
+    <style>
+      :root{
+        --bg:#eef1f6;
+        --surface:#ffffff;
+        --surface-2:#f4f6fa;
+        --ink:#182238;
+        --ink-2:#3d4a63;
+        --muted:#66738c;
+        --line:#dbe1ec;
+        --accent:#8a5a12;
+        --accent-ink:#7a4d0a;
+        --accent-bg:#fdf3e0;
+        --accent-line:#ecd9ac;
+        --navy:#1d2a4a;
+        --navy-ink:#ffffff;
+        --good:#1d6b4a;
+        --good-bg:#e9f5ef;
+        --good-line:#bfe3d2;
+        --shadow:0 1px 2px rgba(24,34,56,.05), 0 10px 30px rgba(24,34,56,.06);
+        --radius:18px;
+      }
+      @media (prefers-color-scheme: dark){
+        :root{
+          --bg:#0d1322;
+          --surface:#151e33;
+          --surface-2:#1a2742;
+          --ink:#edf1f8;
+          --ink-2:#c3cede;
+          --muted:#93a1bb;
+          --line:#2a3a5c;
+          --accent:#f0b95a;
+          --accent-ink:#f5cd85;
+          --accent-bg:#2b2110;
+          --accent-line:#5a451c;
+          --navy:#0a1020;
+          --navy-ink:#f2f5fb;
+          --good:#7fd6ae;
+          --good-bg:#12291f;
+          --good-line:#26543f;
+          --shadow:0 1px 2px rgba(0,0,0,.3), 0 10px 30px rgba(0,0,0,.25);
+        }
+      }
+      *{ box-sizing:border-box; }
+      html{ scroll-behavior:smooth; }
+      body{
+        margin:0;
+        background:var(--bg);
+        color:var(--ink);
+        font-family: ui-sans-system, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        font-size:17px;
+        line-height:1.65;
+        -webkit-font-smoothing:antialiased;
+      }
+      a{ color:var(--accent-ink); }
+      .wrap{ max-width:780px; margin:0 auto; padding:0 20px 56px; }
+
+      /* ---------- Header ---------- */
+      header.hero{
+        background:var(--navy);
+        color:var(--navy-ink);
+        margin:0 -20px;
+        padding:38px 20px 30px;
+      }
+      .hero-inner{ max-width:780px; margin:0 auto; }
+      .app-line{
+        display:flex; align-items:center; gap:10px; flex-wrap:wrap;
+        font-size:.82rem; letter-spacing:.02em; color:#b9c6e2; margin:0 0 14px;
+      }
+      .app-line .pkg{ font-family:ui-monospace, SFMono-Regular, Menlo, monospace; font-size:.78rem; background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.16); padding:3px 9px; border-radius:999px; }
+      h1{
+        font-family: Georgia, "Times New Roman", serif;
+        font-weight:700; font-size:clamp(1.9rem, 6vw, 2.7rem); line-height:1.12; margin:0 0 12px; letter-spacing:-.01em;
+      }
+      .hero p.lead{ margin:0; color:#d6deee; font-size:1.02rem; max-width:56ch; }
+      .hero .meta{ margin:18px 0 0; font-size:.86rem; color:#9fb0d0; display:flex; gap:8px 20px; flex-wrap:wrap; }
+      .hero .meta strong{ color:#e8edf8; font-weight:600; }
+
+      /* ---------- Resumo ---------- */
+      .summary{
+        background:var(--surface); border:1px solid var(--line); border-radius:var(--radius);
+        box-shadow:var(--shadow); padding:22px 22px 8px; margin-top:-22px; position:relative;
+      }
+      .summary h2{ font-size:.8rem; text-transform:uppercase; letter-spacing:.12em; color:var(--muted); margin:0 0 14px; font-weight:700; }
+      .summary-grid{ display:grid; grid-template-columns:1fr 1fr; gap:4px 22px; }
+      .fact{ display:flex; gap:12px; padding:10px 0 14px; border-top:1px solid var(--line); }
+      .fact:first-of-type, .fact:nth-of-type(2){ border-top:none; padding-top:2px; }
+      .fact .mark{
+        flex:0 0 auto; width:26px; height:26px; border-radius:50%;
+        background:var(--good-bg); border:1px solid var(--good-line); color:var(--good);
+        display:flex; align-items:center; justify-content:center; margin-top:2px;
+      }
+      .fact .mark svg{ width:14px; height:14px; }
+      .fact strong{ display:block; font-size:.98rem; line-height:1.35; }
+      .fact span{ display:block; font-size:.88rem; color:var(--muted); line-height:1.45; margin-top:2px; }
+      @media (max-width:560px){ .summary-grid{ grid-template-columns:1fr; } .fact{ border-top:1px solid var(--line) !important; padding-top:12px !important; } .fact:first-of-type{ border-top:none !important; padding-top:2px !important; } }
+
+      /* ---------- Índice ---------- */
+      nav.toc{ margin:26px 0 6px; }
+      nav.toc h2{ font-size:.8rem; text-transform:uppercase; letter-spacing:.12em; color:var(--muted); margin:0 0 8px; font-weight:700; }
+      nav.toc ol{ margin:0; padding:0; list-style:none; display:flex; flex-wrap:wrap; gap:6px; }
+      nav.toc a{
+        display:inline-flex; align-items:center; min-height:36px; padding:6px 13px;
+        background:var(--surface); border:1px solid var(--line); border-radius:999px;
+        color:var(--ink-2); text-decoration:none; font-size:.88rem; font-weight:500;
+      }
+      nav.toc a:hover{ border-color:var(--accent-line); background:var(--accent-bg); color:var(--accent-ink); }
+
+      /* ---------- Seções ---------- */
+      section.policy{
+        background:var(--surface); border:1px solid var(--line); border-radius:var(--radius);
+        box-shadow:var(--shadow); padding:26px 26px 10px; margin-top:18px;
+        scroll-margin-top:16px;
+      }
+      section.policy h2{
+        font-family: Georgia, "Times New Roman", serif;
+        font-size:1.32rem; line-height:1.25; margin:0 0 6px; display:flex; gap:12px; align-items:baseline;
+      }
+      section.policy h2 .num{
+        font-family: ui-sans-system, -apple-system, "Segoe UI", sans-serif;
+        font-size:.78rem; font-weight:700; color:var(--accent-ink);
+        background:var(--accent-bg); border:1px solid var(--accent-line);
+        border-radius:8px; padding:2px 8px; flex:0 0 auto; transform:translateY(-2px);
+      }
+      section.policy p{ margin:0 0 14px; color:var(--ink-2); }
+      section.policy p strong, section.policy li strong{ color:var(--ink); }
+      section.policy ul{ margin:0 0 16px; padding-left:20px; color:var(--ink-2); }
+      section.policy li{ margin-bottom:7px; }
+      section.policy li::marker{ color:var(--accent); }
+      .callout{
+        background:var(--surface-2); border:1px solid var(--line); border-radius:12px;
+        padding:14px 16px; margin:0 0 16px; font-size:.95rem; color:var(--ink-2);
+      }
+      .callout strong{ color:var(--ink); }
+
+      /* ---------- Contato / rodapé ---------- */
+      .contact{
+        background:var(--navy); color:var(--navy-ink); border-radius:var(--radius);
+        padding:26px; margin-top:18px;
+      }
+      .contact h2{ font-family:Georgia, "Times New Roman", serif; font-size:1.3rem; margin:0 0 8px; }
+      .contact p{ margin:0 0 10px; color:#cfdaef; font-size:.97rem; }
+      .contact p:last-child{ margin-bottom:0; }
+      .contact strong{ color:#fff; }
+      footer{ margin-top:26px; text-align:center; color:var(--muted); font-size:.85rem; line-height:1.6; padding:0 8px; }
+      footer .pkg{ font-family:ui-monospace, SFMono-Regular, Menlo, monospace; font-size:.8rem; }
+
+      @media (max-width:560px){
+        body{ font-size:16px; }
+        section.policy{ padding:22px 19px 6px; }
+        .summary{ padding:19px 19px 4px; }
+        .contact{ padding:22px 19px; }
+      }
+      @media (prefers-reduced-motion: reduce){ html{ scroll-behavior:auto; } }
+      @media print{
+        body{ background:#fff; }
+        nav.toc{ display:none; }
+        section.policy, .summary{ box-shadow:none; break-inside:avoid; }
+        header.hero, .contact{ background:#fff; color:#000; }
+        .hero p.lead, .hero .meta, .contact p{ color:#333; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+
+      <header class="hero">
+        <div class="hero-inner">
+          <p class="app-line"><span>Jogo <strong style="color:#fff">Quem Mentiu?</strong></span><span class="pkg">com.luciano.quemmentiu</span></p>
+          <h1>Política de Privacidade</h1>
+          <p class="lead">Esta página explica, de forma simples e direta, como o jogo <strong style="color:#fff">Quem Mentiu?</strong> trata as suas informações. A resposta curta: o jogo foi feito para funcionar sem coletar dados pessoais seus.</p>
+          <p class="meta">
+            <span>Última atualização: <strong>8 de dezembro de 2026</strong></span>
+            <span>Desenvolvedor: <strong>Luciano</strong></span>
+            <span>Categoria: <strong>Quebra-cabeça</strong></span>
+          </p>
+        </div>
+      </header>
+
+      <div class="summary" aria-label="Resumo da política">
+        <h2>Resumo em 4 pontos</h2>
+        <div class="summary-grid">
+          <div class="fact">
+            <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <div><strong>Não coletamos dados pessoais</strong><span>Sem nome, e-mail, telefone, localização ou contatos.</span></div>
+          </div>
+          <div class="fact">
+            <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <div><strong>Sem anúncios e sem rastreamento</strong><span>O jogo não exibe publicidade e não usa ID de publicidade.</span></div>
+          </div>
+          <div class="fact">
+            <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <div><strong>Sem login e sem cadastro</strong><span>Você joga direto, sem criar conta e sem senha.</span></div>
+          </div>
+          <div class="fact">
+            <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <div><strong>Progresso só no seu aparelho</strong><span>Fases, estrelas e pacotes liberados ficam salvos localmente.</span></div>
+          </div>
+        </div>
+      </div>
+
+      <nav class="toc" aria-label="Índice da política">
+        <h2>Nesta página</h2>
+        <ol>
+          <li><a href="#dados">1. Dados que coletamos</a></li>
+          <li><a href="#progresso">2. Progresso do jogo</a></li>
+          <li><a href="#compras">3. Compras no jogo</a></li>
+          <li><a href="#narracao">4. Narração e sons</a></li>
+          <li><a href="#permissoes">5. Permissões</a></li>
+          <li><a href="#anuncios">6. Anúncios e terceiros</a></li>
+          <li><a href="#criancas">7. Crianças</a></li>
+          <li><a href="#direitos">8. Seus direitos</a></li>
+          <li><a href="#alteracoes">9. Alterações</a></li>
+          <li><a href="#contato">10. Contato</a></li>
+        </ol>
+      </nav>
+
+      <section class="policy" id="dados">
+        <h2><span class="num">1</span> Dados que coletamos</h2>
+        <p><strong>O Quem Mentiu? não coleta dados pessoais.</strong> O jogo não pede e não envia para nenhum servidor informações como:</p>
+        <ul>
+          <li>nome, e-mail, telefone ou endereço;</li>
+          <li>localização ou GPS;</li>
+          <li>contatos, fotos, arquivos ou mensagens do seu aparelho;</li>
+          <li>dados de saúde, financeiros ou de qualquer outra conta sua;</li>
+          <li>identificadores de publicidade ou de rastreamento.</li>
+        </ul>
+        <p>Também não usamos ferramentas de análise de uso (analytics) nem serviços de terceiros para acompanhar o que você faz dentro do jogo. Como não coletamos dados, <strong>não vendemos, não alugamos e não compartilhamos dados pessoais com ninguém</strong>.</p>
+      </section>
+
+      <section class="policy" id="progresso">
+        <h2><span class="num">2</span> Progresso do jogo</h2>
+        <p>Para você continuar de onde parou, o jogo guarda algumas informações <strong>apenas dentro do seu próprio aparelho</strong>, como:</p>
+        <ul>
+          <li>quais fases e casos você já concluiu;</li>
+          <li>quantas estrelas você conquistou;</li>
+          <li>quais pacotes de fases já foram liberados;</li>
+          <li>suas preferências dentro do jogo, como som ligado ou desligado.</li>
+        </ul>
+        <div class="callout"><strong>Essas informações não saem do seu aparelho</strong> e não são acessíveis ao desenvolvedor. Se você desinstalar o jogo ou limpar os dados do aplicativo nas configurações do Android, esse progresso é apagado.</div>
+      </section>
+
+      <section class="policy" id="compras">
+        <h2><span class="num">3</span> Compras dentro do jogo</h2>
+        <p>O Quem Mentiu? é gratuito para baixar e jogar. As 5 primeiras fases são gratuitas, e pacotes com fases adicionais podem ser comprados na loja dentro do jogo.</p>
+        <p>Na versão publicada na Google Play, <strong>o pagamento é processado pela própria Google</strong>, por meio do sistema de pagamentos da Google Play. Isso significa que:</p>
+        <ul>
+          <li>nós <strong>não recebemos nem guardamos</strong> número de cartão, dados bancários ou qualquer dado de pagamento seu;</li>
+          <li>o histórico e o gerenciamento das suas compras ficam na sua conta Google, onde você pode consultar recibos e pedir reembolso conforme as regras da Google Play;</li>
+          <li>o jogo recebe apenas a confirmação de que um pacote foi comprado, para liberar as fases correspondentes no seu aparelho.</li>
+        </ul>
+        <p>O tratamento dos dados de pagamento segue a <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de Privacidade do Google</a>.</p>
+      </section>
+
+      <section class="policy" id="narracao">
+        <h2><span class="num">4</span> Narração e sons</h2>
+        <p>O jogo oferece narração dos casos, dos depoimentos, das provas, das dicas e das explicações. Essa narração usa <strong>a voz já instalada no seu próprio aparelho</strong> (o recurso de leitura de texto do Android).</p>
+        <p>O texto lido é o conteúdo do próprio jogo — histórias, depoimentos e provas dos casos. <strong>Nenhum áudio é gravado, nenhum microfone é utilizado</strong> e nada do que é lido é enviado para o desenvolvedor. A trilha sonora e os efeitos sonoros também são reproduzidos localmente, a partir dos arquivos do próprio aplicativo.</p>
+      </section>
+
+      <section class="policy" id="permissoes">
+        <h2><span class="num">5</span> Permissões do aparelho</h2>
+        <p>O Quem Mentiu? <strong>não solicita permissões sensíveis</strong>: ele não pede acesso à sua câmera, microfone, localização, contatos, fotos, arquivos ou telefone.</p>
+        <p>O jogo funciona sem login e sem cadastro. Recursos do sistema usados durante a partida — como a voz do aparelho para a narração e o sistema de pagamentos da Google Play para as compras — são fornecidos pelo Android e pela Google, e funcionam dentro das regras e permissões deles.</p>
+      </section>
+
+      <section class="policy" id="anuncios">
+        <h2><span class="num">6</span> Anúncios e serviços de terceiros</h2>
+        <ul>
+          <li><strong>Sem anúncios:</strong> o jogo não exibe publicidade de nenhum tipo.</li>
+          <li><strong>Sem ID de publicidade:</strong> o jogo não acessa nem utiliza o identificador de publicidade do seu aparelho.</li>
+          <li><strong>Sem rastreamento:</strong> não há ferramentas de analytics, medição de audiência ou rastreamento de comportamento incorporadas ao jogo.</li>
+          <li><strong>Sem compartilhamento:</strong> como nenhum dado pessoal é coletado, nenhum dado pessoal é compartilhado com terceiros.</li>
+        </ul>
+        <p>Os únicos serviços externos envolvidos são os da própria plataforma: a <strong>Google Play</strong> (distribuição do jogo e processamento das compras), que segue a política de privacidade do Google.</p>
+      </section>
+
+      <section class="policy" id="criancas">
+        <h2><span class="num">7</span> Crianças e público do jogo</h2>
+        <p>O Quem Mentiu? é um jogo de dedução e raciocínio indicado para <strong>todos os públicos</strong>. Ele não contém anúncios, não oferece chat nem interação com outros jogadores e não coleta dados de ninguém — incluindo crianças.</p>
+        <p>Como nenhum dado pessoal é coletado, armazenado ou compartilhado, não há coleta de informações de menores de idade por meio do jogo.</p>
+      </section>
+
+      <section class="policy" id="direitos">
+        <h2><span class="num">8</span> Seus direitos e exclusão de dados</h2>
+        <p>Como o jogo não coleta nem mantém dados pessoais em servidores, não há cadastro para consultar, corrigir ou apagar do nosso lado.</p>
+        <ul>
+          <li><strong>Apagar o progresso:</strong> limpe os dados do aplicativo nas configurações do Android ou desinstale o jogo. Isso remove tudo o que estava salvo no aparelho.</li>
+          <li><strong>Gerenciar compras:</strong> recibos, métodos de pagamento e reembolsos são gerenciados na sua conta da Google Play.</li>
+          <li><strong>Dúvidas sobre privacidade:</strong> fale com o desenvolvedor pelo canal de contato indicado na seção abaixo.</li>
+        </ul>
+      </section>
+
+      <section class="policy" id="alteracoes">
+        <h2><span class="num">9</span> Alterações nesta política</h2>
+        <p>Se o jogo ganhar algum recurso que mude a forma como as informações são tratadas, esta página será atualizada <strong>antes</strong> de o recurso entrar em uso, com a nova data de atualização no topo. Recomendamos revisitar esta página de tempos em tempos.</p>
+        <p>A versão vigente é sempre a publicada neste endereço.</p>
+      </section>
+
+      <div class="contact" id="contato">
+        <h2>10. Contato</h2>
+        <p>Responsável pelo aplicativo <strong>Quem Mentiu?</strong>: <strong>Luciano</strong>, desenvolvedor independente.</p>
+        <p>Para dúvidas sobre esta política ou sobre o jogo, use o <strong>e-mail de contato do desenvolvedor exibido na página do Quem Mentiu? na Google Play</strong>, na seção de informações do aplicativo. É por esse canal que respondemos sobre privacidade, compras e funcionamento do jogo.</p>
+      </div>
+
+      <footer>
+        <p>Política de Privacidade do jogo Quem Mentiu? · Pacote <span class="pkg">com.luciano.quemmentiu</span><br />
+        Última atualização: 8 de dezembro de 2026</p>
+      </footer>
+
+    </div>
+  </body>
+</html>
